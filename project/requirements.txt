@@ -1,0 +1,5 @@
+pydantic
+rich
+# Placeholder for LLM SDK:
+# google-genai
+# openai
